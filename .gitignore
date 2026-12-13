@@ -1,0 +1,17 @@
+# data and weights (shared via Google Drive)
+datasets/
+models/
+weights/
+*.pt
+*.pkl
+*.pth
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# logs and outputs
+wandb/
+results/
+*.log
